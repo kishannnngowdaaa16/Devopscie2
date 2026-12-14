@@ -20,7 +20,7 @@ public class Calculator {
         return (double) a / b;
     }
     public void demoIssues(int x) {
-        // TODO: remove intentional issues after demo
+       
         int unusedValue = 42;
         String serverIp = "192.168.1.10";
         if (x == x) {
