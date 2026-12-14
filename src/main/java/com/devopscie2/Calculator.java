@@ -18,13 +18,11 @@ public class Calculator {
             throw new IllegalArgumentException("Cannot divide by zero");
         }
         return (double) a / b;
-    }
-    public void demoIssues(int x) {
-       
+public void demoIssues(int x) {
+        // TODO: remove intentional issues after demo
         int unusedValue = 42;
-        String serverIp = "192.168.1.10";
         if (x == x) {
-            System.out.println("Always true: " + serverIp);
+            System.out.println("Always true");
         }
         String emptyText = null;
         System.out.println(emptyText.length());
